@@ -1,20 +1,20 @@
 {
-  "version": "1.0.1",
-  "build": 1597,
-  "branch": "maintenance-v1.0.1",
+  "version": "1.0.2",
+  "build": 1598,
+  "branch": "development-v1.0.2-christmas",
   "source": {
-    "version": "1.0.1",
-    "build": 1597,
+    "version": "1.0.2",
+    "build": 1598,
     "sourceRepository": "nickmoo-stuff/seamen-pool-development",
-    "sourceCommit": "3856e3028480dfaa20497363831518f978cbf75f",
+    "sourceCommit": "06c620206cbe84356bd6cf97758341f85e05afdc",
     "sourcePath": "www",
-    "previousBrowserRelease": "v1.0.0-b1595",
-    "release": "v1.0.1-b1597-qa2",
+    "previousBrowserRelease": "v1.0.1-b1597-qa2",
+    "release": "v1.0.2-b1598",
     "preservedCreditsCommit": "3ebb59d9e5200951dda2c383638cf2eff0d43089",
-    "qaRound": 2
+    "qaRound": 1
   },
   "nativeBillingAvailable": false,
   "deployed": false,
-  "report": "docs/MAINTENANCE-v1.0.1-REVIEW.md",
-  "qaRound": 2
+  "report": "docs/CHRISTMAS-v1.0.2-REVIEW.md",
+  "qaRound": 1
 }

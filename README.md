@@ -1,3 +1,7 @@
+# v1.0.2/build1598 — Christmas Multiplayer browser candidate
+
+Branch `development-v1.0.2-christmas`; new immutable release `releases/v1.0.2-b1598/`. Previous releases, installed PWA identity and save origin remain preserved. [Review and manual QA](docs/CHRISTMAS-v1.0.2-REVIEW.md). No merge/deployment.
+
 # Browser deployment candidate: v1.0.1 / build 1597
 
 This review branch selects `releases/v1.0.1-b1597-qa2/`, with a verified root worker. See [deployment correction, tests and review checklist](docs/MAINTENANCE-v1.0.1-REVIEW.md). The copied Android `www` remains unchanged; do not deploy it directly over this launcher. Rebuild browser inventories with `python tools/prepare-maintenance-browser.py` after any relevant change.
