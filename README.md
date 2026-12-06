@@ -1,3 +1,7 @@
+# v1.0.2/build1599 — QA Round1 browser candidate
+
+[Corrections, screenshots and manual QA](docs/QA1599-REVIEW.md). Incorporates production main626acb5 and preserves build1598. No merge/deployment.
+
 # v1.0.2/build1598 — Christmas Multiplayer browser candidate
 
 Branch `development-v1.0.2-christmas`; new immutable release `releases/v1.0.2-b1598/`. Previous releases, installed PWA identity and save origin remain preserved. [Review and manual QA](docs/CHRISTMAS-v1.0.2-REVIEW.md). No merge/deployment.
