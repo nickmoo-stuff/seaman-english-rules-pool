@@ -1,0 +1,118 @@
+{
+  "version": "1.0.2",
+  "build": 1599,
+  "checks": [
+    {
+      "name": "fresh verified v1.0.2/build1599; all offline entries and music load; single root worker; browser purchases/ownership unavailable",
+      "status": "PASS"
+    },
+    {
+      "name": "installed PWA root launches offline, saved state remains, real local frame shot works offline",
+      "status": "PASS"
+    },
+    {
+      "name": "real build1598-to-build1599 upgrade: active frame unchanged, explicit restart reaches v1, saves/trophies/cosmetics/settings retained; old caches retained",
+      "status": "PASS"
+    },
+    {
+      "name": "corrupt update rejected; old version works offline without clearing data; retry recovers v1",
+      "status": "PASS"
+    },
+    {
+      "name": "missing update rejected; old version works offline without clearing data; retry recovers v1",
+      "status": "PASS"
+    },
+    {
+      "name": "interrupt update rejected; old version works offline without clearing data; retry recovers v1",
+      "status": "PASS"
+    },
+    {
+      "name": "fresh integrity failure remains blocked; retry succeeds after complete deployment",
+      "status": "PASS"
+    },
+    {
+      "name": "exact maintenance source projection; 106 source files; all public v1.0.0/previous release and Android/native trees unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "97 offline hashes, release checksums, preserved PWA identity and all release/root JavaScript syntax",
+      "status": "PASS"
+    },
+    {
+      "name": "previous QA1 same-version release remains byte-identical",
+      "status": "PASS"
+    },
+    {
+      "name": "previous build1596 QA2 release remains byte-identical",
+      "status": "PASS"
+    },
+    {
+      "name": "approved build1597 release preserved byte-identically",
+      "status": "PASS"
+    },
+    {
+      "name": "production build1598 preserved byte-identically",
+      "status": "PASS"
+    },
+    {
+      "name": "styled submenu/screenshots at desktop, portrait and landscape",
+      "status": "PASS"
+    },
+    {
+      "name": "full knockout 4: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "full knockout 8: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "full league 4: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "full league 5: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "full league 6: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "full league 7: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "full league 8: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "current-turn AI/BD3, uppercase, exactly-once, incomplete/incorrect/timeout/repeat/menu guards and local P2 without rewards",
+      "status": "PASS"
+    },
+    {
+      "name": "release local P1 shortcut, editable-field/nonlocal isolation, first-five-T guard and no rewards",
+      "status": "PASS"
+    },
+    {
+      "name": "release Story rejects local sequence without career/ownership changes",
+      "status": "PASS"
+    },
+    {
+      "name": "AI-only final retains boss theme through result announcement, one looping deck and clean champion exit",
+      "status": "PASS"
+    }
+  ],
+  "counts": {
+    "PASS": 25,
+    "FAIL": 0
+  },
+  "baseline": "626acb5",
+  "sourceCommit": "eea3d663bcd11c038ca0909e9b97c2e810d7591e",
+  "deployed": false,
+  "notTested": [
+    "Physical Android/iOS/Windows, actual signing/building/purchases and Play versionCode availability",
+    "Live deployment (not authorised)"
+  ],
+  "logNote": "The PWA raw log retains its legacy v1.0.1 label; the configured actual previous release was v1.0.2-b1598 from main626acb5."
+}
