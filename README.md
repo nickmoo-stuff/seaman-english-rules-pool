@@ -1,3 +1,7 @@
+# v1.0.2 (Build 1602) — competition mute and Lucy soundtrack
+
+[Report, traced audio finding, automated evidence and QA](docs/BUILD1602-REVIEW.md). New immutable `releases/v1.0.2-b1602/`, preserving production main, older releases, save origin and PWA identity. Android QA is a separate package. No merge/deployment.
+
 # v1.0.2 (Build 1601) — Christmas Multiplayer follow-up
 
 [Investigation, changes, automated evidence and manual QA](docs/BUILD1601-REVIEW.md). New immutable release `releases/v1.0.2-b1601/`, preserving production main, earlier releases, saves and PWA identity. Android QA is a separate package. No merge/deployment.

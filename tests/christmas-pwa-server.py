@@ -5,7 +5,7 @@ from urllib.parse import urlsplit,parse_qs
 import subprocess,json,socket
 ROOT=Path(__file__).resolve().parents[1]
 SNAP={}
-for build,commit in [('old','c36d014')]:
+for build,commit in [('old','8e64c76')]:
  SNAP[build]={n:subprocess.check_output(['git','show',commit+':'+n],cwd=ROOT) for n in ['index.html','service-worker.js','sw.js','manifest.webmanifest','icon-192.png','icon-512.png']}
 state={'build':'new','fault':'','kind':'corrupt'}
 class Handler(SimpleHTTPRequestHandler):

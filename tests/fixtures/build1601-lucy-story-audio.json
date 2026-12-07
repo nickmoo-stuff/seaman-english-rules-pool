@@ -1,0 +1,24 @@
+{
+  "baseline": "40a3f98e0502214453a0d465032a3be7952b5eb3",
+  "method": "Unmocked Chromium, actual Lucy profile -> authored intro -> Story frame, fetched currentSrc bytes",
+  "trace": {
+    "id": "lucy_fir",
+    "intro": {
+      "scene": "chapter_4_lucy_fir_challenge",
+      "boss": "lucy_fir",
+      "src": "http://127.0.0.1:8067/assets/k4/Lucy%20Fir%20challenge.mp3",
+      "key": "lucy_challenge",
+      "deck": 0,
+      "time": 0.165079
+    },
+    "match": {
+      "boss": "lucy_fir",
+      "src": "http://127.0.0.1:8067/assets/k4/Lucy%20Fir%20challenge.mp3",
+      "key": "lucy_challenge",
+      "deck": 0,
+      "time": 0.28729,
+      "playing": 1
+    },
+    "sha256": "d14e9e0fb00c72f537f642cc7539142c9d169b005f9ac261e7fa0195434e047e"
+  }
+}

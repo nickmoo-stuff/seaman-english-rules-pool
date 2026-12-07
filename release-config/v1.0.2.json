@@ -1,11 +1,11 @@
 {
   "version": "1.0.2",
-  "build": 1601,
+  "build": 1602,
   "sourceRepository": "nickmoo-stuff/seamen-pool-development",
-  "sourceCommit": "40a3f98e0502214453a0d465032a3be7952b5eb3",
+  "sourceCommit": "1425edc603fc5bb05438123b050c4d8add90b073",
   "sourcePath": "www",
-  "previousBrowserRelease": "v1.0.2-b1600",
-  "release": "v1.0.2-b1601",
+  "previousBrowserRelease": "v1.0.2-b1601",
+  "release": "v1.0.2-b1602",
   "preservedCreditsCommit": "3ebb59d9e5200951dda2c383638cf2eff0d43089",
   "qaRound": 1
 }
