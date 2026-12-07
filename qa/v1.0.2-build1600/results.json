@@ -1,0 +1,130 @@
+{
+  "version": "1.0.2",
+  "build": 1600,
+  "baseline": "5734853",
+  "sourceCommit": "c36207666ddf398ff47829f38a7feba4350594c2",
+  "checks": [
+    {
+      "name": "fresh verified v1.0.2/build1600; all offline entries and music load; single root worker; browser purchases/ownership unavailable",
+      "status": "PASS"
+    },
+    {
+      "name": "installed PWA root launches offline, saved state remains, real local frame shot works offline",
+      "status": "PASS"
+    },
+    {
+      "name": "real build1599-to-build1600 upgrade: active frame unchanged, explicit restart reaches v1, saves/trophies/cosmetics/settings retained; old caches retained",
+      "status": "PASS"
+    },
+    {
+      "name": "corrupt update rejected; old version works offline without clearing data; retry recovers v1",
+      "status": "PASS"
+    },
+    {
+      "name": "missing update rejected; old version works offline without clearing data; retry recovers v1",
+      "status": "PASS"
+    },
+    {
+      "name": "interrupt update rejected; old version works offline without clearing data; retry recovers v1",
+      "status": "PASS"
+    },
+    {
+      "name": "fresh integrity failure remains blocked; retry succeeds after complete deployment",
+      "status": "PASS"
+    },
+    {
+      "name": "exact maintenance source projection; 106 source files; all public v1.0.0/previous release and Android/native trees unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "97 offline hashes, release checksums, preserved PWA identity and all release/root JavaScript syntax",
+      "status": "PASS"
+    },
+    {
+      "name": "previous QA1 same-version release remains byte-identical",
+      "status": "PASS"
+    },
+    {
+      "name": "previous build1596 QA2 release remains byte-identical",
+      "status": "PASS"
+    },
+    {
+      "name": "approved build1597 release preserved byte-identically",
+      "status": "PASS"
+    },
+    {
+      "name": "production build1598 preserved byte-identically",
+      "status": "PASS"
+    },
+    {
+      "name": "production build1599 preserved byte-identically",
+      "status": "PASS"
+    },
+    {
+      "name": "live-frame retirement preserves exact table, persists selected AI and schedules actual AI profile",
+      "status": "PASS"
+    },
+    {
+      "name": "human-involved completion restores one menu deck and offers permanent retirement between frames",
+      "status": "PASS"
+    },
+    {
+      "name": "retirement reload, no reclamation, computed game typography, dynamic version/build labels and Story isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "both human seats retire in existing frame with exact table, Chapter2 string identities/profiles/personalities and all-AI turn handoff",
+      "status": "PASS"
+    },
+    {
+      "name": "styled submenu/screenshots at desktop, portrait and landscape",
+      "status": "PASS"
+    },
+    {
+      "name": "full knockout 4: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "full knockout 8: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "full league 4: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "full league 5: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "full league 6: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "full league 7: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "full league 8: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "current-turn AI/BD3, uppercase, exactly-once, incomplete/incorrect/timeout/repeat/menu guards and local P2 without rewards",
+      "status": "PASS"
+    },
+    {
+      "name": "future authoritative build increment updates all existing existing release boot/title/menu labels and browser title automatically",
+      "status": "PASS"
+    }
+  ],
+  "counts": {
+    "PASS": 28,
+    "FAIL": 0
+  },
+  "notTested": [
+    "Physical Android/iOS/Windows and signed AAB",
+    "Live deployment, actual purchases and Play versionCode availability"
+  ],
+  "deployed": false,
+  "note": "Initial version fixture expected the development-only footer; release-mode test now explicitly asserts the three existing released positions and title. All retained release labels update dynamically."
+}

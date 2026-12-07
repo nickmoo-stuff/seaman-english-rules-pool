@@ -1,3 +1,7 @@
+# v1.0.2 (Build 1600) — Christmas Multiplayer candidate
+
+[Five fixes, tests, release notes and owner QA](docs/BUILD1600-REVIEW.md). Immutable `releases/v1.0.2-b1600/`, preserving origin, PWA identity and previous releases. The historical root `www` is not the Android candidate; use the separate Android QA ZIP. No merge/deployment.
+
 # v1.0.2/build1599 — QA Round1 browser candidate
 
 [Corrections, screenshots and manual QA](docs/QA1599-REVIEW.md). Incorporates production main626acb5 and preserves build1598. No merge/deployment.
