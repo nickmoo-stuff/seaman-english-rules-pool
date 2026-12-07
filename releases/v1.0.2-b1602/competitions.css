@@ -1,0 +1,32 @@
+.competition-screen{position:fixed;inset:0;z-index:70;overflow:auto;overscroll-behavior:contain;padding:max(12px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));background:#160f09;color:#fff;touch-action:pan-y}
+.competition-screen[hidden]{display:none}.competition-card{max-width:1000px;margin:auto;padding:16px;border:1px solid #ad8245;border-radius:14px;background:#281c12}.competition-card button,.competition-card select,.competition-card input{min-height:44px;margin:5px 0}.competition-card>button{display:block;width:100%}.competition-card label{display:block}.competition-card input,.competition-card select{max-width:100%;width:100%}.competition-card fieldset{margin:12px 0;border:1px solid #80613c;border-radius:8px}.competition-card .ai-name{color:#ffc9e2}.competition-card .human-name{color:#fff}.competition-card table{width:100%;border-collapse:collapse}.competition-card th,.competition-card td{padding:8px 5px;text-align:left;border-bottom:1px solid #80613c}.competition-scroll{overflow-x:auto}.qualifier{background:#374029}.competition-fixtures{padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}.competition-fixtures li{padding:12px;border:1px solid #80613c;border-radius:8px}.next-fixture{border:3px solid #edbf64!important}.upcoming{opacity:.8}.completed{background:#243126}.competition-coin{border:3px solid #e5b43f;background:#9c6b11;color:#fff2bb;border-radius:50%;width:90px;height:90px;display:grid;place-items:center;font-size:30px;margin:14px auto}.flipped{animation:competition-flip .6s ease-out}.competition-champion{text-align:center;padding:20px;background:radial-gradient(#6a4b18,#281c12);border-radius:12px}.competition-champion>div{font-size:80px}.competition-champion h2{font-size:clamp(28px,5vw,64px);overflow-wrap:anywhere}.competition-confetti{display:block;color:#ffd26a;font-size:36px;animation:competition-celebrate 1s ease-in-out 3}@keyframes competition-flip{from{transform:rotateY(0)}to{transform:rotateY(1080deg)}}@keyframes competition-celebrate{50%{transform:translateY(-12px)}}@media(prefers-reduced-motion:reduce){.flipped,.competition-confetti{animation:none}}
+
+.competition-avatar{width:28px;height:28px;object-fit:contain;vertical-align:middle;border-radius:4px}
+/* QA1: reuse modal-secondary and player-form rather than native browser controls. */
+.competition-screen{font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at top,#352214,#160f09 75%)}
+.competition-card{box-shadow:0 14px 45px #0008,inset 0 1px #ffe8ac18;background:linear-gradient(160deg,#302116,#1d150e)}
+.competition-card h1,.competition-card h2,.competition-card legend{color:#e8c477;text-shadow:0 2px 2px #0008}
+.competition-card button{font-family:inherit;padding:12px 16px;transition:background .17s,border-color .17s,box-shadow .17s;touch-action:manipulation}
+.competition-card button:active{background:#24180e;box-shadow:inset 0 2px 6px #0008;transform:translateY(1px)}
+.competition-card button:focus-visible,.competition-card input:focus-visible,.competition-card select:focus-visible,.competition-card summary:focus-visible{outline:3px solid #f1cf83;outline-offset:3px}
+.competition-card button:disabled{opacity:.45;cursor:default;transform:none}
+.competition-card input,.competition-card select{box-sizing:border-box;min-height:48px;border:1px solid #8a6a45;border-radius:9px;background:#120e0a;color:#f5ead5;padding:10px 12px;font:inherit;accent-color:#c9963c;color-scheme:dark}
+.competition-card select option{background:#241a12;color:#f5ead5}
+.competition-card fieldset{background:#241a12;padding:12px;margin:14px 0}
+.competition-card summary{padding:14px 10px;min-height:44px;cursor:pointer;color:#e8c477;font-weight:800;border:1px solid #80613c;border-radius:9px;background:#302014}
+.competition-card .competition-fixtures li{background:linear-gradient(#30251b,#21180f);line-height:1.6;overflow-wrap:anywhere}
+.competition-card table{background:#21180f;border:1px solid #80613c;border-radius:9px;color:#f5ead5}
+.competition-card th{color:#e8c477;background:#3a2a1c}.competition-card tr.qualifier{background:#374029}
+.competition-card [role=status]{color:#f2d59e;overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){.competition-card button{transition:none;transform:none}}
+
+/* Reuse computed game typography, not a separate browser-default serif UI. */
+.competition-screen{font-family:var(--competition-ui-font)}
+.competition-card h1,.competition-card h2,.competition-card legend{font-family:var(--competition-title-font)}
+.competition-card button,.competition-card input,.competition-card select,.competition-card option{font-family:var(--competition-ui-font)}
+
+#gameApp .competition-ai-name{color:#ffc9e2}
+#gameMenuRetire{font-family:inherit}
+
+/* Keep the existing fixed universal mute clear of long competition headings. */
+.competition-card>h1{padding-right:46px}

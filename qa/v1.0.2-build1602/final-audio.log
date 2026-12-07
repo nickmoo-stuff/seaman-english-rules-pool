@@ -1,0 +1,4 @@
+TRACE knockout final actual source http://127.0.0.1:8068/releases/v1.0.2-b1602/assets/k4/Lucy%20Fir%20challenge.mp3 SHA-256 d14e9e0fb00c72f537f642cc7539142c9d169b005f9ac261e7fa0195434e047e
+PASS knockout native playback: final invokes Lucy and matches actual Story recording by SHA-256; mute/coin/frame/result do not restart it; shuffled music before/after and clean exit retained
+TRACE league final actual source http://127.0.0.1:8068/releases/v1.0.2-b1602/assets/k4/Lucy%20Fir%20challenge.mp3 SHA-256 d14e9e0fb00c72f537f642cc7539142c9d169b005f9ac261e7fa0195434e047e
+PASS league native playback: final invokes Lucy and matches actual Story recording by SHA-256; mute/coin/frame/result do not restart it; shuffled music before/after and clean exit retained

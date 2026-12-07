@@ -1,0 +1,9 @@
+PASS styled submenu/screenshots at desktop, portrait and landscape
+PASS full knockout 4: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation
+PASS full knockout 8: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation
+PASS full league 4: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation
+PASS full league 5: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation
+PASS full league 6: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation
+PASS full league 7: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation
+PASS full league 8: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation
+PASS current-turn AI/BD3, uppercase, exactly-once, incomplete/incorrect/timeout/repeat/menu guards and local P2 without rewards
