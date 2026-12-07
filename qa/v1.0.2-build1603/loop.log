@@ -1,0 +1,1 @@
+PASS byte-range HTTP fixture, unmocked MP3 decoding and natural HTML audio loop after seeking near the actual end; no synthetic ended event, extra play(), restart request or overlapping deck

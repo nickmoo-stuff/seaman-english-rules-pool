@@ -1,20 +1,20 @@
 {
   "version": "1.0.2",
-  "build": 1602,
+  "build": 1603,
   "branch": "development-v1.0.2-christmas",
   "source": {
     "version": "1.0.2",
-    "build": 1602,
+    "build": 1603,
     "sourceRepository": "nickmoo-stuff/seamen-pool-development",
-    "sourceCommit": "1425edc603fc5bb05438123b050c4d8add90b073",
+    "sourceCommit": "0fc55853e4236278a8e74e10624bf7fb22f47e49",
     "sourcePath": "www",
-    "previousBrowserRelease": "v1.0.2-b1601",
-    "release": "v1.0.2-b1602",
+    "previousBrowserRelease": "v1.0.2-b1602",
+    "release": "v1.0.2-b1603",
     "preservedCreditsCommit": "3ebb59d9e5200951dda2c383638cf2eff0d43089",
     "qaRound": 1
   },
   "nativeBillingAvailable": false,
   "deployed": false,
-  "report": "docs/BUILD1602-REVIEW.md",
+  "report": "docs/BUILD1603-REVIEW.md",
   "qaRound": 1
 }
