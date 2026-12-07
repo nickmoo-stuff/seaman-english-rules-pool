@@ -1,3 +1,7 @@
+# v1.0.2 (Build 1601) — Christmas Multiplayer follow-up
+
+[Investigation, changes, automated evidence and manual QA](docs/BUILD1601-REVIEW.md). New immutable release `releases/v1.0.2-b1601/`, preserving production main, earlier releases, saves and PWA identity. Android QA is a separate package. No merge/deployment.
+
 # v1.0.2 (Build 1600) — Christmas Multiplayer candidate
 
 [Five fixes, tests, release notes and owner QA](docs/BUILD1600-REVIEW.md). Immutable `releases/v1.0.2-b1600/`, preserving origin, PWA identity and previous releases. The historical root `www` is not the Android candidate; use the separate Android QA ZIP. No merge/deployment.

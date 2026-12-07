@@ -1,0 +1,13 @@
+PASS competition shuffled bag plays every match track once and advances naturally
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+0 !== 17
+
+    at /workspace/seaman-english-rules-pool/tests/build1601.cjs:3:1930 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 0,
+  expected: 17,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
