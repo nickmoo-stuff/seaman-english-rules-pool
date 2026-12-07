@@ -1,0 +1,8 @@
+PASS actual UI between Nick/Chris vs AI 1,6: first-tier 2,3,4,5 → 5
+PASS actual UI between Graham/Shelle vs AI 2,3: first-tier 1,4,5,6 → 1
+PASS actual UI between  Holly /Nick vs AI 1,6: first-tier 2,4,5 → 4
+PASS actual UI between Deckhand Dave/Sweaty Simon vs AI 3,4: first-tier 5,6 → 5
+PASS actual UI live Nick/Chris vs AI 1,6: first-tier 2,3,4,5 → 3
+PASS actual UI live Graham/Shelle vs AI 2,3: first-tier 1,4,5,6 → 4
+PASS actual UI live  Holly /Nick vs AI 1,6: first-tier 2,4,5 → 4
+PASS actual UI live Deckhand Dave/Sweaty Simon vs AI 3,4: first-tier 5,6 → 5

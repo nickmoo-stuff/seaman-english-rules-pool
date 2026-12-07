@@ -1,0 +1,3 @@
+PASS complete Story opponent matrix: only Vaper/Lucy select Iron Maw; Blackball/Wiggles/Blockbeard retain the old recording; other opponents unchanged
+PASS both new encounters: rejected start retries the new asset once; paused resume retains time; fresh rematch begins at zero
+PASS supplied MP3 byte count/SHA-256 and unchanged previous recording

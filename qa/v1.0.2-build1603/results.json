@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-07T20:40:50.375178+00:00",
+  "version": "1.0.2",
+  "build": 1603,
+  "source": {
+    "version": "1.0.2",
+    "build": 1603,
+    "sourceRepository": "nickmoo-stuff/seamen-pool-development",
+    "sourceCommit": "0fc55853e4236278a8e74e10624bf7fb22f47e49",
+    "sourcePath": "www",
+    "previousBrowserRelease": "v1.0.2-b1602",
+    "release": "v1.0.2-b1603",
+    "preservedCreditsCommit": "3ebb59d9e5200951dda2c383638cf2eff0d43089",
+    "qaRound": 1
+  },
+  "tests": [
+    {
+      "group": "assets",
+      "name": "exact maintenance source projection; 107 source files; all public v1.0.0/previous release and Android/native trees unchanged",
+      "status": "PASS"
+    },
+    {
+      "group": "assets",
+      "name": "98 offline hashes, release checksums, preserved PWA identity and all release/root JavaScript syntax",
+      "status": "PASS"
+    },
+    {
+      "group": "assets",
+      "name": "previous QA1 same-version release remains byte-identical",
+      "status": "PASS"
+    },
+    {
+      "group": "assets",
+      "name": "previous build1596 QA2 release remains byte-identical",
+      "status": "PASS"
+    },
+    {
+      "group": "assets",
+      "name": "approved build1597 release preserved byte-identically",
+      "status": "PASS"
+    },
+    {
+      "group": "assets",
+      "name": "production build1598 preserved byte-identically",
+      "status": "PASS"
+    },
+    {
+      "group": "assets",
+      "name": "production build1599 preserved byte-identically",
+      "status": "PASS"
+    },
+    {
+      "group": "assets",
+      "name": "production build1600 preserved byte-identically",
+      "status": "PASS"
+    },
+    {
+      "group": "assets",
+      "name": "production build1601 preserved byte-identically",
+      "status": "PASS"
+    },
+    {
+      "group": "assets",
+      "name": "production build1602 preserved byte-identically",
+      "status": "PASS"
+    },
+    {
+      "group": "assignment",
+      "name": "complete Story opponent matrix: only Vaper/Lucy select Iron Maw; Blackball/Wiggles/Blockbeard retain the old recording; other opponents unchanged",
+      "status": "PASS"
+    },
+    {
+      "group": "assignment",
+      "name": "both new encounters: rejected start retries the new asset once; paused resume retains time; fresh rematch begins at zero",
+      "status": "PASS"
+    },
+    {
+      "group": "assignment",
+      "name": "supplied MP3 byte count/SHA-256 and unchanged previous recording",
+      "status": "PASS"
+    },
+    {
+      "group": "loop",
+      "name": "byte-range HTTP fixture, unmocked MP3 decoding and natural HTML audio loop after seeking near the actual end; no synthetic ended event, extra play(), restart request or overlapping deck",
+      "status": "PASS"
+    },
+    {
+      "group": "session",
+      "name": "competition shuffled bag plays every match track once and advances naturally",
+      "status": "PASS"
+    },
+    {
+      "group": "session",
+      "name": "unchanged track/time through overview, coin, frames, results and retirement; controls moved; six real T events and shifted keys; final-only interruption and explicit exit cleanup",
+      "status": "PASS"
+    },
+    {
+      "group": "retry",
+      "name": "blocked competition start retries on resume, deduplicates in-flight playback and uses one active deck",
+      "status": "PASS"
+    },
+    {
+      "group": "retry",
+      "name": "paused/background track survives a rejected resume without rewinding, including gesture retry; mute/volume retained",
+      "status": "PASS"
+    },
+    {
+      "group": "retry",
+      "name": "duplicate ended events, stale ended callbacks and late rejected requests cannot revive an exited session",
+      "status": "PASS"
+    },
+    {
+      "group": "real-audio",
+      "name": "unmocked Chromium media playback: clock advances monotonically on the same track/deck with no extra play() through coin/frame/result/overview/retirement; exit restores one menu deck",
+      "status": "PASS"
+    },
+    {
+      "group": "final-audio",
+      "name": "knockout native playback: final invokes Lucy and matches the supplied Iron Maw recording by SHA-256; mute/coin/frame/result do not restart it; shuffled music before/after and clean exit retained",
+      "status": "PASS"
+    },
+    {
+      "group": "final-audio",
+      "name": "league native playback: final invokes Lucy and matches the supplied Iron Maw recording by SHA-256; mute/coin/frame/result do not restart it; shuffled music before/after and clean exit retained",
+      "status": "PASS"
+    },
+    {
+      "group": "priority",
+      "name": "actual UI between Nick/Chris vs AI 1,6: first-tier 2,3,4,5 \u2192 5",
+      "status": "PASS"
+    },
+    {
+      "group": "priority",
+      "name": "actual UI between Graham/Shelle vs AI 2,3: first-tier 1,4,5,6 \u2192 1",
+      "status": "PASS"
+    },
+    {
+      "group": "priority",
+      "name": "actual UI between  Holly /Nick vs AI 1,6: first-tier 2,4,5 \u2192 4",
+      "status": "PASS"
+    },
+    {
+      "group": "priority",
+      "name": "actual UI between Deckhand Dave/Sweaty Simon vs AI 3,4: first-tier 5,6 \u2192 5",
+      "status": "PASS"
+    },
+    {
+      "group": "priority",
+      "name": "actual UI live Nick/Chris vs AI 1,6: first-tier 2,3,4,5 \u2192 3",
+      "status": "PASS"
+    },
+    {
+      "group": "priority",
+      "name": "actual UI live Graham/Shelle vs AI 2,3: first-tier 1,4,5,6 \u2192 4",
+      "status": "PASS"
+    },
+    {
+      "group": "priority",
+      "name": "actual UI live  Holly /Nick vs AI 1,6: first-tier 2,4,5 \u2192 4",
+      "status": "PASS"
+    },
+    {
+      "group": "priority",
+      "name": "actual UI live Deckhand Dave/Sweaty Simon vs AI 3,4: first-tier 5,6 \u2192 5",
+      "status": "PASS"
+    },
+    {
+      "group": "exhaustion",
+      "name": "actual eight-human registration/retirement UI: genuine Chapter1 name exhaustion \u2192 both Chapter2 candidates \u2192 all five Chapter3 candidates \u2192 readable total-exhaustion error with no mutation; replacements persist on reload",
+      "status": "PASS"
+    },
+    {
+      "group": "version",
+      "name": "actual release-mode boot/title/menu/tab version labels show1603 and automatically track an authoritative future build1604",
+      "status": "PASS"
+    },
+    {
+      "group": "mute",
+      "name": "knockout 1440x1000: identical shared button/style/position on setup/draw/fixtures/coin/results/champion; mouse/touch mute preserves track/deck/time; frame/header sharing, home restoration and restart persistence",
+      "status": "PASS"
+    },
+    {
+      "group": "mute",
+      "name": "league 1440x1000: identical shared button/style/position on setup/draw/fixtures/coin/results/champion; mouse/touch mute preserves track/deck/time; frame/header sharing, home restoration and restart persistence",
+      "status": "PASS"
+    },
+    {
+      "group": "mute",
+      "name": "knockout 390x844: identical shared button/style/position on setup/draw/fixtures/coin/results/champion; mouse/touch mute preserves track/deck/time; frame/header sharing, home restoration and restart persistence",
+      "status": "PASS"
+    },
+    {
+      "group": "mute",
+      "name": "league 390x844: identical shared button/style/position on setup/draw/fixtures/coin/results/champion; mouse/touch mute preserves track/deck/time; frame/header sharing, home restoration and restart persistence",
+      "status": "PASS"
+    },
+    {
+      "group": "mute",
+      "name": "knockout 855x384: identical shared button/style/position on setup/draw/fixtures/coin/results/champion; mouse/touch mute preserves track/deck/time; frame/header sharing, home restoration and restart persistence",
+      "status": "PASS"
+    },
+    {
+      "group": "mute",
+      "name": "league 855x384: identical shared button/style/position on setup/draw/fixtures/coin/results/champion; mouse/touch mute preserves track/deck/time; frame/header sharing, home restoration and restart persistence",
+      "status": "PASS"
+    },
+    {
+      "group": "competitions",
+      "name": "styled submenu/screenshots at desktop, portrait and landscape",
+      "status": "PASS"
+    },
+    {
+      "group": "competitions",
+      "name": "full knockout 4: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "group": "competitions",
+      "name": "full knockout 8: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "group": "competitions",
+      "name": "full league 4: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "group": "competitions",
+      "name": "full league 5: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "group": "competitions",
+      "name": "full league 6: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "group": "competitions",
+      "name": "full league 7: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "group": "competitions",
+      "name": "full league 8: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "group": "competitions",
+      "name": "current-turn AI/BD3, uppercase, exactly-once, incomplete/incorrect/timeout/repeat/menu guards and local P2 without rewards",
+      "status": "PASS"
+    },
+    {
+      "group": "pwa",
+      "name": "fresh verified v1.0.2/build1603; all offline entries and music load; single root worker; browser purchases/ownership unavailable",
+      "status": "PASS"
+    },
+    {
+      "group": "pwa",
+      "name": "new Iron Maw recording is integrity-cached and fetched byte-exact while fully offline",
+      "status": "PASS"
+    },
+    {
+      "group": "pwa",
+      "name": "installed PWA root launches offline, saved state remains, real local frame shot works offline",
+      "status": "PASS"
+    },
+    {
+      "group": "pwa",
+      "name": "real build1602-to-build1603 upgrade: active frame unchanged, explicit restart reaches v1, saves/trophies/cosmetics/settings retained; old caches retained",
+      "status": "PASS"
+    },
+    {
+      "group": "pwa",
+      "name": "corrupt update rejected; old version works offline without clearing data; retry recovers v1",
+      "status": "PASS"
+    },
+    {
+      "group": "pwa",
+      "name": "missing update rejected; old version works offline without clearing data; retry recovers v1",
+      "status": "PASS"
+    },
+    {
+      "group": "pwa",
+      "name": "interrupt update rejected; old version works offline without clearing data; retry recovers v1",
+      "status": "PASS"
+    },
+    {
+      "group": "pwa",
+      "name": "fresh integrity failure remains blocked; retry succeeds after complete deployment",
+      "status": "PASS"
+    }
+  ],
+  "counts": {
+    "PASS": 55,
+    "FAIL": 0
+  },
+  "limitations": [
+    "Linux Chromium; no physical Windows wrapper/Android/iOS/Safari or signed app build",
+    "State/rejected-play tests use mocked media; Story/final hashes and separate playback/loop tests use native Chromium media",
+    "Natural-loop seek uses a Range-capable HTTP fixture",
+    "No real Play purchase, native policy change, merge, deployment or publication"
+  ]
+}

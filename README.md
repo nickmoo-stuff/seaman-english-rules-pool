@@ -1,3 +1,7 @@
+# v1.0.2 (Build 1603) — The Iron Maw
+
+[Assignments, recording integrity, automated evidence and QA](docs/BUILD1603-REVIEW.md). New immutable `releases/v1.0.2-b1603/`, preserving previous releases, save origin and PWA identity. Android QA is a separate package. No merge/deployment.
+
 # v1.0.2 (Build 1602) — competition mute and Lucy soundtrack
 
 [Report, traced audio finding, automated evidence and QA](docs/BUILD1602-REVIEW.md). New immutable `releases/v1.0.2-b1602/`, preserving production main, older releases, save origin and PWA identity. Android QA is a separate package. No merge/deployment.

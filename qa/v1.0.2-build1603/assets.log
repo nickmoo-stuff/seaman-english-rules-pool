@@ -1,0 +1,10 @@
+PASS exact maintenance source projection; 107 source files; all public v1.0.0/previous release and Android/native trees unchanged
+PASS 98 offline hashes, release checksums, preserved PWA identity and all release/root JavaScript syntax
+PASS previous QA1 same-version release remains byte-identical
+PASS previous build1596 QA2 release remains byte-identical
+PASS approved build1597 release preserved byte-identically
+PASS production build1598 preserved byte-identically
+PASS production build1599 preserved byte-identically
+PASS production build1600 preserved byte-identically
+PASS production build1601 preserved byte-identically
+PASS production build1602 preserved byte-identically

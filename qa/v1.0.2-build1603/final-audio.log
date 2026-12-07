@@ -1,0 +1,4 @@
+TRACE knockout final actual source http://127.0.0.1:8068/releases/v1.0.2-b1603/assets/audio/The_Iron_Maw.mp3 SHA-256 0ae82a1f4942b682d7846fbfa55f7663164597a9d2c6314f1d1b02a229c13734
+PASS knockout native playback: final invokes Lucy and matches the supplied Iron Maw recording by SHA-256; mute/coin/frame/result do not restart it; shuffled music before/after and clean exit retained
+TRACE league final actual source http://127.0.0.1:8068/releases/v1.0.2-b1603/assets/audio/The_Iron_Maw.mp3 SHA-256 0ae82a1f4942b682d7846fbfa55f7663164597a9d2c6314f1d1b02a229c13734
+PASS league native playback: final invokes Lucy and matches the supplied Iron Maw recording by SHA-256; mute/coin/frame/result do not restart it; shuffled music before/after and clean exit retained
