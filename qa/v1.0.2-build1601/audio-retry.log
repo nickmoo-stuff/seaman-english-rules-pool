@@ -1,0 +1,3 @@
+PASS blocked competition start retries on resume, deduplicates in-flight playback and uses one active deck
+PASS paused/background track survives a rejected resume without rewinding, including gesture retry; mute/volume retained
+PASS duplicate ended events, stale ended callbacks and late rejected requests cannot revive an exited session

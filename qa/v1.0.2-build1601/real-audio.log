@@ -1,0 +1,1 @@
+PASS unmocked Chromium media playback: clock advances monotonically on the same track/deck with no extra play() through coin/frame/result/overview/retirement; exit restores one menu deck

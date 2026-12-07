@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-07T09:21:20.685944+00:00",
+  "version": "1.0.2",
+  "build": 1601,
+  "source": {
+    "version": "1.0.2",
+    "build": 1601,
+    "sourceRepository": "nickmoo-stuff/seamen-pool-development",
+    "sourceCommit": "40a3f98e0502214453a0d465032a3be7952b5eb3",
+    "sourcePath": "www",
+    "previousBrowserRelease": "v1.0.2-b1600",
+    "release": "v1.0.2-b1601",
+    "preservedCreditsCommit": "3ebb59d9e5200951dda2c383638cf2eff0d43089",
+    "qaRound": 1
+  },
+  "tests": [
+    {
+      "group": "assets",
+      "name": "exact maintenance source projection; 106 source files; all public v1.0.0/previous release and Android/native trees unchanged",
+      "status": "PASS"
+    },
+    {
+      "group": "assets",
+      "name": "97 offline hashes, release checksums, preserved PWA identity and all release/root JavaScript syntax",
+      "status": "PASS"
+    },
+    {
+      "group": "assets",
+      "name": "previous QA1 same-version release remains byte-identical",
+      "status": "PASS"
+    },
+    {
+      "group": "assets",
+      "name": "previous build1596 QA2 release remains byte-identical",
+      "status": "PASS"
+    },
+    {
+      "group": "assets",
+      "name": "approved build1597 release preserved byte-identically",
+      "status": "PASS"
+    },
+    {
+      "group": "assets",
+      "name": "production build1598 preserved byte-identically",
+      "status": "PASS"
+    },
+    {
+      "group": "assets",
+      "name": "production build1599 preserved byte-identically",
+      "status": "PASS"
+    },
+    {
+      "group": "assets",
+      "name": "production build1600 preserved byte-identically",
+      "status": "PASS"
+    },
+    {
+      "group": "pwa",
+      "name": "fresh verified v1.0.2/build1601; all offline entries and music load; single root worker; browser purchases/ownership unavailable",
+      "status": "PASS"
+    },
+    {
+      "group": "pwa",
+      "name": "installed PWA root launches offline, saved state remains, real local frame shot works offline",
+      "status": "PASS"
+    },
+    {
+      "group": "pwa",
+      "name": "real build1600-to-build1601 upgrade: active frame unchanged, explicit restart reaches v1, saves/trophies/cosmetics/settings retained; old caches retained",
+      "status": "PASS"
+    },
+    {
+      "group": "pwa",
+      "name": "corrupt update rejected; old version works offline without clearing data; retry recovers v1",
+      "status": "PASS"
+    },
+    {
+      "group": "pwa",
+      "name": "missing update rejected; old version works offline without clearing data; retry recovers v1",
+      "status": "PASS"
+    },
+    {
+      "group": "pwa",
+      "name": "interrupt update rejected; old version works offline without clearing data; retry recovers v1",
+      "status": "PASS"
+    },
+    {
+      "group": "pwa",
+      "name": "fresh integrity failure remains blocked; retry succeeds after complete deployment",
+      "status": "PASS"
+    },
+    {
+      "group": "competitions",
+      "name": "styled submenu/screenshots at desktop, portrait and landscape",
+      "status": "PASS"
+    },
+    {
+      "group": "competitions",
+      "name": "full knockout 4: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "group": "competitions",
+      "name": "full knockout 8: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "group": "competitions",
+      "name": "full league 4: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "group": "competitions",
+      "name": "full league 5: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "group": "competitions",
+      "name": "full league 6: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "group": "competitions",
+      "name": "full league 7: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "group": "competitions",
+      "name": "full league 8: shortcut advancement, final-only music/resume/cleanup, champion/persistence/isolation",
+      "status": "PASS"
+    },
+    {
+      "group": "competitions",
+      "name": "current-turn AI/BD3, uppercase, exactly-once, incomplete/incorrect/timeout/repeat/menu guards and local P2 without rewards",
+      "status": "PASS"
+    },
+    {
+      "group": "music",
+      "name": "competition shuffled bag plays every match track once and advances naturally",
+      "status": "PASS"
+    },
+    {
+      "group": "music",
+      "name": "unchanged track/time through overview, coin, frames, results and retirement; controls moved; six real T events and shifted keys; final-only interruption and explicit exit cleanup",
+      "status": "PASS"
+    },
+    {
+      "group": "audio-retry",
+      "name": "blocked competition start retries on resume, deduplicates in-flight playback and uses one active deck",
+      "status": "PASS"
+    },
+    {
+      "group": "audio-retry",
+      "name": "paused/background track survives a rejected resume without rewinding, including gesture retry; mute/volume retained",
+      "status": "PASS"
+    },
+    {
+      "group": "audio-retry",
+      "name": "duplicate ended events, stale ended callbacks and late rejected requests cannot revive an exited session",
+      "status": "PASS"
+    },
+    {
+      "group": "real-audio",
+      "name": "unmocked Chromium media playback: clock advances monotonically on the same track/deck with no extra play() through coin/frame/result/overview/retirement; exit restores one menu deck",
+      "status": "PASS"
+    },
+    {
+      "group": "priority",
+      "name": "actual UI between Nick/Chris vs AI 1,6: first-tier 2,3,4,5 \u2192 2",
+      "status": "PASS"
+    },
+    {
+      "group": "priority",
+      "name": "actual UI between Graham/Shelle vs AI 2,3: first-tier 1,4,5,6 \u2192 6",
+      "status": "PASS"
+    },
+    {
+      "group": "priority",
+      "name": "actual UI between  Holly /Nick vs AI 1,6: first-tier 2,4,5 \u2192 5",
+      "status": "PASS"
+    },
+    {
+      "group": "priority",
+      "name": "actual UI between Deckhand Dave/Sweaty Simon vs AI 3,4: first-tier 5,6 \u2192 5",
+      "status": "PASS"
+    },
+    {
+      "group": "priority",
+      "name": "actual UI live Nick/Chris vs AI 1,6: first-tier 2,3,4,5 \u2192 2",
+      "status": "PASS"
+    },
+    {
+      "group": "priority",
+      "name": "actual UI live Graham/Shelle vs AI 2,3: first-tier 1,4,5,6 \u2192 5",
+      "status": "PASS"
+    },
+    {
+      "group": "priority",
+      "name": "actual UI live  Holly /Nick vs AI 1,6: first-tier 2,4,5 \u2192 2",
+      "status": "PASS"
+    },
+    {
+      "group": "priority",
+      "name": "actual UI live Deckhand Dave/Sweaty Simon vs AI 3,4: first-tier 5,6 \u2192 5",
+      "status": "PASS"
+    },
+    {
+      "group": "exhaustion",
+      "name": "actual eight-human registration/retirement UI: genuine Chapter1 name exhaustion \u2192 both Chapter2 candidates \u2192 all five Chapter3 candidates \u2192 readable total-exhaustion error with no mutation; replacements persist on reload",
+      "status": "PASS"
+    },
+    {
+      "group": "version",
+      "name": "actual release-mode boot/title/menu/tab version labels show1601 and automatically track an authoritative future build1602",
+      "status": "PASS"
+    }
+  ],
+  "counts": {
+    "PASS": 40,
+    "FAIL": 0
+  },
+  "limitations": [
+    "Linux Chromium only; physical Windows/Android/iOS and background audio unverified",
+    "Media state/blocked request tests are mocks; real-audio.log uses native Chromium play/pause/clock",
+    "No Android build, real Play purchase, merge, publish or deployment",
+    "Readiness includes a byte-identical final source pin after QA; native billing is unavailable in browser"
+  ]
+}
