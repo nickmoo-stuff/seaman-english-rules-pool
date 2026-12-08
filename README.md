@@ -1,3 +1,7 @@
+# v1.0.2 (Build 1604) — final Christmas coin polish
+
+[Changes, real rendered-motion/PCM checks, update recovery and QA](docs/BUILD1604-REVIEW.md). New immutable `releases/v1.0.2-b1604/`; previous releases, saves and PWA identity retained. Android QA is a separate guarded package. No merge/deployment.
+
 # v1.0.2 (Build 1603) — The Iron Maw
 
 [Assignments, recording integrity, automated evidence and QA](docs/BUILD1603-REVIEW.md). New immutable `releases/v1.0.2-b1603/`, preserving previous releases, save origin and PWA identity. Android QA is a separate package. No merge/deployment.

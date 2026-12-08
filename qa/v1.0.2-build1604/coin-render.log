@@ -1,0 +1,10 @@
+Targeted final rerun: TEST_URL=http://127.0.0.1:8068/releases/v1.0.2-b1604/ node tests/build1604-coin-render.cjs
+PASS normal 1440x1000 skull: actual launch/edge-on flips/alternating faces/bounce/2s settle; centred contained raster glyph (48x49); single RNG draw and delayed reveal
+PASS normal 1440x1000 anchor: actual launch/edge-on flips/alternating faces/bounce/2s settle; centred contained raster glyph (52x48); single RNG draw and delayed reveal
+PASS actual screenshot pixels demonstrate airborne coin movement, independently of transforms/classes
+PASS normal 390x844 skull: actual launch/edge-on flips/alternating faces/bounce/2s settle; centred contained raster glyph (48x49); single RNG draw and delayed reveal
+PASS normal 390x844 anchor: actual launch/edge-on flips/alternating faces/bounce/2s settle; centred contained raster glyph (52x48); single RNG draw and delayed reveal
+PASS normal 855x384 skull: actual launch/edge-on flips/alternating faces/bounce/2s settle; centred contained raster glyph (42x43); single RNG draw and delayed reveal
+PASS normal 855x384 anchor: actual launch/edge-on flips/alternating faces/bounce/2s settle; centred contained raster glyph (44x42); single RNG draw and delayed reveal
+PASS reduced 390x844: stationary outcome, short settle gate, centred single anchor face
+PASS reduced 855x384: stationary outcome, short settle gate, centred single anchor face

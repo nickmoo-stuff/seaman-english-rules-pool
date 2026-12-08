@@ -1,0 +1,17 @@
+PASS fresh verified v1.0.2/build1604; all offline entries and music load; single root worker; browser purchases/ownership unavailable
+PASS new Iron Maw recording is integrity-cached and fetched byte-exact while fully offline
+PASS installed PWA root launches offline, saved state remains, real local frame shot works offline
+PASS new coin component works fully offline; correct rendered face and saved breaker survive offline root reload without replay
+PASS real build1603-to-build1604 upgrade: active frame unchanged, explicit restart reaches v1, saves/trophies/cosmetics/settings retained; old caches retained
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(await p.evaluate(async()=>!(await caches.keys()).some(x=>x.startsWith('seamen-browser-v1.0.2-b1604-'))))
+
+    at /workspace/seaman-english-rules-pool/tests/christmas-pwa.cjs:34:315 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

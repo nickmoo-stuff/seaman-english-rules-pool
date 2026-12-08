@@ -1,0 +1,8 @@
+Command: node tests/build1604-mute.cjs
+TEST_URL=http://127.0.0.1:8068/releases/v1.0.2-b1604/
+PASS knockout 1440x1000: identical shared button/style/position on setup/draw/fixtures/coin/results/champion; mouse/touch mute preserves track/deck/time; frame/header sharing, home restoration and restart persistence
+PASS league 1440x1000: identical shared button/style/position on setup/draw/fixtures/coin/results/champion; mouse/touch mute preserves track/deck/time; frame/header sharing, home restoration and restart persistence
+PASS knockout 390x844: identical shared button/style/position on setup/draw/fixtures/coin/results/champion; mouse/touch mute preserves track/deck/time; frame/header sharing, home restoration and restart persistence
+PASS league 390x844: identical shared button/style/position on setup/draw/fixtures/coin/results/champion; mouse/touch mute preserves track/deck/time; frame/header sharing, home restoration and restart persistence
+PASS knockout 855x384: identical shared button/style/position on setup/draw/fixtures/coin/results/champion; mouse/touch mute preserves track/deck/time; frame/header sharing, home restoration and restart persistence
+PASS league 855x384: identical shared button/style/position on setup/draw/fixtures/coin/results/champion; mouse/touch mute preserves track/deck/time; frame/header sharing, home restoration and restart persistence

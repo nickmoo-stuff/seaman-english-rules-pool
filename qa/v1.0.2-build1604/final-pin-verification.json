@@ -1,0 +1,7 @@
+{
+  "sourceCommit": "b19768cce84eddd44040d2c1be3d0384b62e8cc1",
+  "testedPayloadByteIdenticalAfterFinalPin": true,
+  "files": 110,
+  "build": 1604,
+  "cacheManifestHash": "a9d60a5d43f738e5c0dcbbc7f83aa85478d97bde41bf26d2333e2f3cfabd8fac"
+}

@@ -1,0 +1,4 @@
+Command: node tests/build1604.cjs
+TEST_URL=http://127.0.0.1:8068/releases/v1.0.2-b1604/
+PASS competition shuffled bag plays every match track once and advances naturally
+PASS unchanged track/time through overview, coin, frames, results and retirement; controls moved; six real T events and shifted keys; final-only interruption and explicit exit cleanup

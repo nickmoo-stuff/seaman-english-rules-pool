@@ -1,0 +1,9 @@
+Command: node tests/build1604-coin-recovery.cjs
+TEST_URL=http://127.0.0.1:8068/releases/v1.0.2-b1604/
+PASS back: immediate persisted anchor, rapid-click/start protection, quiet interrupt, no reroll/replay/stale callback and correct recovered face
+PASS reload: immediate persisted anchor, rapid-click/start protection, quiet interrupt, no reroll/replay/stale callback and correct recovered face
+PASS hidden: immediate persisted anchor, rapid-click/start protection, quiet interrupt, no reroll/replay/stale callback and correct recovered face
+PASS pagehide: immediate persisted anchor, rapid-click/start protection, quiet interrupt, no reroll/replay/stale callback and correct recovered face
+PASS knockout AI-only: explicit manual toss and settle before simulation, saved breaker preserved
+PASS league AI-only: explicit manual toss and settle before simulation, saved breaker preserved
+PASS existing app reduced-motion preference also suppresses spinning/launching
