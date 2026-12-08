@@ -1,0 +1,3 @@
+Command: node tests/build1604-real-audio.cjs
+TEST_URL=http://127.0.0.1:8068/releases/v1.0.2-b1604/
+PASS unmocked Chromium media playback: clock advances monotonically on the same track/deck with no extra play() through coin/frame/result/overview/retirement; exit restores one menu deck

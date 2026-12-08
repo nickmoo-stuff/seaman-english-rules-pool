@@ -1,0 +1,17 @@
+const assert=require('node:assert/strict'),{chromium}=require('playwright'),{setup,saved,painted,tapAudio}=require('./helpers/coin.cjs');
+(async()=>{const browser=await chromium.launch({executablePath:'/usr/bin/chromium',args:['--no-sandbox']});try{
+ for(const mode of ['back','reload','hidden','pagehide']){
+  const p=await setup(browser,{type:mode==='back'?'league':'knockout',roll:.9});await tapAudio(p);
+  await p.locator('#compFlip').click();const first=await saved(p);assert.equal(first.face,'anchor');assert(first.fixture.breaker);assert.equal(await p.locator('#compPlay').count(),0);await p.evaluate(()=>{const b=document.getElementById('compFlip');for(let i=0;i<30;i++)b.click();});assert.equal(await p.evaluate(()=>coinRandomCalls),1);assert(await p.evaluate(()=>gameApp.hidden));await p.waitForTimeout(200);
+  if(mode==='back'){await p.locator('#compBoard').click();await p.waitForTimeout(2100);assert.equal(await p.locator('#compCoin').count(),0);await p.locator('#compNext').click();}
+  else if(mode==='reload'){await p.reload();await p.locator('#enterTavern').click();await p.waitForTimeout(2800);await tapAudio(p);await p.locator('#titleLocalMultiplayer').click();await p.locator('#compResume').click();await p.locator('#compNext').click();}
+  else if(mode==='hidden'){await p.evaluate(()=>{Object.defineProperty(document,'hidden',{configurable:true,get:()=>true});document.dispatchEvent(new Event('visibilitychange'));});await p.evaluate(()=>{delete document.hidden;document.dispatchEvent(new Event('visibilitychange'));});}
+  else await p.evaluate(()=>window.dispatchEvent(new Event('pagehide')));
+  await p.locator('#compPlay').waitFor();assert.equal(await p.locator('#compFlip').count(),0);assert.equal(await p.evaluate(()=>SeamenCompetitionCoin.running()),false);assert.equal((await saved(p)).raw,first.raw);await painted(p,'anchor');await p.waitForTimeout(2100);assert.equal(await p.evaluate(()=>document.querySelector('.competition-coin-stage').getAnimations({subtree:true}).length),0);const late=await p.evaluate(()=>Math.max(0,...coinAudioSamples.slice(-30).map(s=>s.rms)));assert(late<.0001,'No late landing or replay sound');
+  console.log('PASS '+mode+': immediate persisted anchor, rapid-click/start protection, quiet interrupt, no reroll/replay/stale callback and correct recovered face');await p.close();
+ }
+ for(const type of ['knockout','league']){
+  const p=await setup(browser,{type,ai:true,motion:'reduce'});assert.equal((await saved(p)).fixture.breaker,null);assert(await p.locator('#compFlip').isVisible());assert.equal(await p.locator('#compPlay').count(),0);await p.locator('#compFlip').click();const first=await saved(p);await p.locator('#compPlay').waitFor();assert.equal((await saved(p)).fixture.breaker,first.fixture.breaker);await p.locator('#compPlay').click();await p.locator('#compContinue').waitFor();console.log('PASS '+type+' AI-only: explicit manual toss and settle before simulation, saved breaker preserved');await p.close();
+ }
+ const p=await setup(browser);await p.evaluate(()=>{reducedCharacterPortraitMotion=true;refreshAudioSettings();});const at=Date.now();await p.locator('#compFlip').click();await p.locator('#compPlay').waitFor();assert(Date.now()-at<1300);await painted(p,'skull');console.log('PASS existing app reduced-motion preference also suppresses spinning/launching');await p.close();
+}finally{await browser.close();}})().catch(e=>{console.error(e);process.exitCode=1});

@@ -1,0 +1,126 @@
+{
+  "tests": [
+    {
+      "suite": "competitions",
+      "exitCode": 0,
+      "status": "PASS",
+      "groups": 9,
+      "seconds": 401.94
+    },
+    {
+      "suite": "session",
+      "exitCode": 0,
+      "status": "PASS",
+      "groups": 2,
+      "seconds": 17.27
+    },
+    {
+      "suite": "retry",
+      "exitCode": 0,
+      "status": "PASS",
+      "groups": 3,
+      "seconds": 6.91
+    },
+    {
+      "suite": "real",
+      "exitCode": 0,
+      "status": "PASS",
+      "groups": 1,
+      "seconds": 10.04
+    },
+    {
+      "suite": "final",
+      "exitCode": 0,
+      "status": "PASS",
+      "groups": 2,
+      "seconds": 48.94
+    },
+    {
+      "suite": "priority",
+      "exitCode": 0,
+      "status": "PASS",
+      "groups": 8,
+      "seconds": 66.49
+    },
+    {
+      "suite": "exhaustion",
+      "exitCode": 0,
+      "status": "PASS",
+      "groups": 1,
+      "seconds": 21.9
+    },
+    {
+      "suite": "version",
+      "exitCode": 0,
+      "status": "PASS",
+      "groups": 1,
+      "seconds": 3.65,
+      "rerun": "/tmp/build1604-browser-version-final.log",
+      "initialFailureRetained": true
+    },
+    {
+      "suite": "mute",
+      "exitCode": 0,
+      "status": "PASS",
+      "groups": 6,
+      "seconds": 250.47
+    },
+    {
+      "suite": "assignment",
+      "exitCode": 0,
+      "status": "PASS",
+      "groups": 3,
+      "seconds": 8.43
+    },
+    {
+      "suite": "loop",
+      "exitCode": 0,
+      "status": "PASS",
+      "groups": 1,
+      "seconds": 7.23
+    },
+    {
+      "suite": "coin-render",
+      "exitCode": 0,
+      "status": "PASS",
+      "groups": 9,
+      "seconds": 80.21,
+      "targetedTouchRerunPassed": true
+    },
+    {
+      "suite": "coin-audio",
+      "exitCode": 0,
+      "status": "PASS",
+      "groups": 6,
+      "seconds": 43.95,
+      "rerun": "/tmp/build1604-browser-audio-clock-final.log",
+      "initialFailureRetained": true
+    },
+    {
+      "suite": "coin-recovery",
+      "exitCode": 0,
+      "status": "PASS",
+      "groups": 7,
+      "seconds": 86.83
+    },
+    {
+      "suite": "pwa",
+      "exitCode": 0,
+      "status": "PASS",
+      "groups": 9,
+      "seconds": 62.29,
+      "rerun": "/tmp/build1604-pwa-final.log",
+      "initialFailureRetained": true
+    },
+    {
+      "suite": "assets",
+      "status": "PASS",
+      "exitCode": 0,
+      "groups": 11
+    }
+  ],
+  "counts": {
+    "PASS": 79,
+    "FAIL": 0
+  }
+}

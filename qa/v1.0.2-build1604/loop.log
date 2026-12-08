@@ -1,0 +1,3 @@
+Command: node tests/build1604-loop.cjs
+TEST_URL=http://127.0.0.1:8068/releases/v1.0.2-b1604/
+PASS byte-range HTTP fixture, unmocked MP3 decoding and natural HTML audio loop after seeking near the actual end; no synthetic ended event, extra play(), restart request or overlapping deck

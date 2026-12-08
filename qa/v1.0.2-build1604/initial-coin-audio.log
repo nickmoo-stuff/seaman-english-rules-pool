@@ -1,0 +1,15 @@
+Command: node tests/build1604-coin-audio.cjs
+TEST_URL=http://127.0.0.1:8068/releases/v1.0.2-b1604/
+PASS normal: native AudioContext/analyser PCM launch=0.0235, landing=0.0687; timed audio, master/music separation and unchanged background track
+PASS quarter: native AudioContext/analyser PCM launch=0.0059, landing=0.0172; timed audio, master/music separation and unchanged background track
+PASS muted: native AudioContext/analyser PCM launch=0.0000, landing=0.0000; timed audio, master/music separation and unchanged background track
+PASS music-muted: native AudioContext/analyser PCM launch=0.0079, landing=0.0661; timed audio, master/music separation and unchanged background track
+AssertionError [ERR_ASSERTION]: Actual launch PCM is audible/nonzero
+    at /workspace/seaman-english-rules-pool/tests/build1604-coin-audio.cjs:9:61 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

@@ -9,12 +9,12 @@ for name in files:
  expected=b"/* Browser release uses the verified root worker only. */\nimportScripts('../../service-worker.js');\n" if rel.name in ['sw.js','service-worker.js'] else project(str(rel),expected)
  if rel.name=='manifest.webmanifest':expected=(r/'manifest.webmanifest').read_bytes()
  assert (bundle/rel).read_bytes()==expected,rel
-assert "APP_VERSION='1.0.2'" in (bundle/'game.js').read_text() and 'APP_BUILD_NUMBER=1603;' in (bundle/'game.js').read_text()
+assert "APP_VERSION='1.0.2'" in (bundle/'game.js').read_text() and 'APP_BUILD_NUMBER=1604;' in (bundle/'game.js').read_text()
 assert "BUILD_MODE='release'" in (bundle/'game.js').read_text()
 for name in subprocess.check_output(['git','ls-tree','-r','--name-only','a3ce560','releases/v1.0.0-b1595','releases/v0.17.52-b1582','www','native-patches'],cwd=r,text=True).splitlines():assert (r/name).read_bytes()==subprocess.check_output(['git','show','a3ce560:'+name],cwd=r),name
 print('PASS exact maintenance source projection;',len(files),'source files; all public v1.0.0/previous release and Android/native trees unchanged')
-payload=json.loads((bundle/'pwa-manifest.js').read_text()[18:].rstrip(';\n'));assert payload['id']=='v1.0.2-b1603'
-assert payload['cache'].startswith('seamen-browser-v1.0.2-b1603-')
+payload=json.loads((bundle/'pwa-manifest.js').read_text()[18:].rstrip(';\n'));assert payload['id']=='v1.0.2-b1604'
+assert payload['cache'].startswith('seamen-browser-v1.0.2-b1604-')
 for name,h in payload['files']:assert digest((r/('index.html' if name=='./' else name)).read_bytes())==h,name
 for line in (bundle/'SHA256SUMS.txt').read_text().splitlines():
  h,name=line.split('  ',1);assert digest((bundle/name).read_bytes())==h,name
@@ -46,3 +46,6 @@ print('PASS production build1601 preserved byte-identically')
 
 for name in subprocess.check_output(['git','ls-tree','-r','--name-only','6c23ff2','releases/v1.0.2-b1602'],cwd=r,text=True).splitlines():assert (r/name).read_bytes()==subprocess.check_output(['git','show','6c23ff2:'+name],cwd=r),name
 print('PASS production build1602 preserved byte-identically')
+
+for name in subprocess.check_output(['git','ls-tree','-r','--name-only','8aea5f9','releases/v1.0.2-b1603'],cwd=r,text=True).splitlines():assert (r/name).read_bytes()==subprocess.check_output(['git','show','8aea5f9:'+name],cwd=r),name
+print('PASS production build1603 preserved byte-identically')

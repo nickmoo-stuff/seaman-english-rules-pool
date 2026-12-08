@@ -1,0 +1,5 @@
+Command: node tests/build1604-audio-retry.cjs
+TEST_URL=http://127.0.0.1:8068/releases/v1.0.2-b1604/
+PASS blocked competition start retries on resume, deduplicates in-flight playback and uses one active deck
+PASS paused/background track survives a rejected resume without rewinding, including gesture retry; mute/volume retained
+PASS duplicate ended events, stale ended callbacks and late rejected requests cannot revive an exited session

@@ -1,0 +1,5 @@
+Command: node tests/build1604-music.cjs
+TEST_URL=http://127.0.0.1:8068/releases/v1.0.2-b1604/
+PASS complete Story opponent matrix: only Vaper/Lucy select Iron Maw; Blackball/Wiggles/Blockbeard retain the old recording; other opponents unchanged
+PASS both new encounters: rejected start retries the new asset once; paused resume retains time; fresh rematch begins at zero
+PASS supplied MP3 byte count/SHA-256 and unchanged previous recording

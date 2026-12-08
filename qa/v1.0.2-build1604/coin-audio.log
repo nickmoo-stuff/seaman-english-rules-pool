@@ -1,0 +1,7 @@
+Targeted rerun after harness correction; same tested browser payload.
+PASS normal: native AudioContext/AudioWorklet PCM launch=0.0444, landing=0.0970; timed audio, master/music separation and unchanged background track
+PASS quarter: native AudioContext/AudioWorklet PCM launch=0.0105, landing=0.0229; timed audio, master/music separation and unchanged background track
+PASS muted: native AudioContext/AudioWorklet PCM launch=0.0000, landing=0.0000; timed audio, master/music separation and unchanged background track
+PASS music-muted: native AudioContext/AudioWorklet PCM launch=0.0409, landing=0.0847; timed audio, master/music separation and unchanged background track
+PASS mute-in-flight: native AudioContext/AudioWorklet PCM launch=0.0361, landing=0.0000; timed audio, master/music separation and unchanged background track
+PASS mute-tail: native AudioContext/AudioWorklet PCM launch=0.0361, landing=0.0847; timed audio, master/music separation and unchanged background track
